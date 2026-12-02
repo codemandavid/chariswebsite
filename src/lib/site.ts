@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { routing, type AppPathname, type Locale } from "@/i18n/routing";
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://charishaus.de").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://charishaus.org").replace(/\/$/, "");
 
 /** Localized path for a route template, e.g. ("/events", "de") → "/de/veranstaltungen" */
 export function localizedPath(
