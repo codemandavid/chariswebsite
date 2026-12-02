@@ -57,6 +57,7 @@ npm run preview   # build + run in the real Cloudflare Workers runtime locally
 ### 2. Cloudflare (charishaus.org; charis-haus.com and the www addresses redirect to it)
 Deploys run on Cloudflare **Workers Builds**, connected to this GitHub repo: every push to `main` builds and deploys.
 Dashboard → Workers & Pages → Create → Import a repository → `codemandavid/chariswebsite`:
+- Project name: `chariswebsite` (must match `name` in wrangler.jsonc)
 - Build command: `npx opennextjs-cloudflare build`
 - Deploy command: `npx opennextjs-cloudflare deploy`
 
