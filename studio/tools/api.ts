@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { useClient } from "sanity";
 
-export const SITE_URL = (process.env.SANITY_STUDIO_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+export const SITE_URL = (process.env.SANITY_STUDIO_SITE_URL || "https://charishaus.org").replace(/\/$/, "");
 
 /** Fetch a protected website API with the logged-in editor's Sanity token. */
 export function useSiteApi<T>(path: string) {

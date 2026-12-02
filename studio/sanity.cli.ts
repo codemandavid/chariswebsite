@@ -7,5 +7,5 @@ export default defineCliConfig({
   },
   // Hosted at https://charishaus.sanity.studio
   studioHost: "charishaus",
-  deployment: { autoUpdates: true },
+  deployment: { appId: "hzlrzzd0kgcj8imhrdtu9kg1", autoUpdates: true },
 });
