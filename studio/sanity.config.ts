@@ -8,7 +8,7 @@ import { messagesTool } from "./tools/messages";
 export default defineConfig({
   name: "charis-haus",
   title: "Charis Haus Admin",
-  projectId: process.env.SANITY_STUDIO_PROJECT_ID || "REPLACE_ME",
+  projectId: process.env.SANITY_STUDIO_PROJECT_ID || "arrn2s1a",
   dataset: process.env.SANITY_STUDIO_DATASET || "production",
   // Token login so the Analytics/Messages tabs can authenticate against the website API
   auth: { loginMethod: "token" },

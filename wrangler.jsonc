@@ -26,6 +26,8 @@
 
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://charishaus.org",
+    "NEXT_PUBLIC_SANITY_PROJECT_ID": "arrn2s1a",
+    "NEXT_PUBLIC_SANITY_DATASET": "production",
     "CONTACT_FROM": "website@charishaus.org",
     "CONTACT_TO": "thecharishaus@gmail.com",
     "STUDIO_ORIGIN": "https://charishaus.sanity.studio"
