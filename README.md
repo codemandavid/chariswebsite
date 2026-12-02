@@ -54,13 +54,13 @@ npm run preview   # build + run in the real Cloudflare Workers runtime locally
    ```
 5. Invite other admins under **Members**. Anyone who is a member can edit and see analytics.
 
-### 2. Cloudflare (domain is already there)
-```bash
-npx wrangler login
-npx wrangler d1 create charis-haus          # copy database_id into wrangler.jsonc
-npm run db:migrate                          # create tables in production
-```
-In `wrangler.jsonc`, replace every `REPLACE_WITH_YOUR_DOMAIN` and uncomment `routes`.
+### 2. Cloudflare (charishaus.org; charis-haus.com and the www addresses redirect to it)
+Deploys run on Cloudflare **Workers Builds**, connected to this GitHub repo: every push to `main` builds and deploys.
+Dashboard → Workers & Pages → Create → Import a repository → `codemandavid/chariswebsite`:
+- Build command: `npx opennextjs-cloudflare build`
+- Deploy command: `npx opennextjs-cloudflare deploy`
+
+The first deploy creates the `charis-haus` D1 database automatically, and the site creates its tables on first use.
 
 **Turnstile** (Dashboard → Turnstile → Add widget for your domain):
 ```bash

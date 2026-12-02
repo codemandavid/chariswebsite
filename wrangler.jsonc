@@ -8,12 +8,12 @@
   "observability": { "enabled": true },
 
   // Cookieless visitor analytics + contact messages.
-  // Create with: npx wrangler d1 create charis-haus  → paste the id below.
+  // No database_id: the first `wrangler deploy` creates the database, and the
+  // app creates its tables on first use (src/lib/cf.ts).
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "charis-haus",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
       "migrations_dir": "migrations"
     }
   ],

@@ -25,13 +25,35 @@ export type Env = {
   STUDIO_ORIGIN?: string;
 };
 
+/**
+ * Same tables as migrations/0001_init.sql, created on first use so a fresh
+ * D1 database works without running migrations by hand. Keep both in sync.
+ */
+const SCHEMA = [
+  `CREATE TABLE IF NOT EXISTS pageviews (id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL, day TEXT NOT NULL, path TEXT NOT NULL, locale TEXT, referrer TEXT, device TEXT, country TEXT, visitor TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_pageviews_day ON pageviews(day)`,
+  `CREATE TABLE IF NOT EXISTS messages (id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, topic TEXT, message TEXT NOT NULL, locale TEXT, emailed INTEGER NOT NULL DEFAULT 0)`,
+];
+let schemaReady: Promise<unknown> | null = null;
+
+function ensureSchema(db: D1) {
+  schemaReady ??= db.batch(SCHEMA.map((s) => db.prepare(s))).catch((e) => {
+    schemaReady = null; // retry on the next request
+    throw e;
+  });
+  return schemaReady;
+}
+
 export async function cfEnv(): Promise<Env> {
+  let env: Env;
   try {
-    const { env } = await getCloudflareContext({ async: true });
-    return { ...(process.env as Env), ...(env as unknown as Env) };
+    const ctx = await getCloudflareContext({ async: true });
+    env = { ...(process.env as Env), ...(ctx.env as unknown as Env) };
   } catch {
     return process.env as Env;
   }
+  if (env.DB) await ensureSchema(env.DB);
+  return env;
 }
 
 export function clientIp(req: Request) {
