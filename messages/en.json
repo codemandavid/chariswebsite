@@ -1,0 +1,119 @@
+{
+  "nav": {
+    "home": "Home",
+    "events": "Events",
+    "ministries": "Ministries",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "Language"
+  },
+  "cta": {
+    "planVisit": "Plan your visit",
+    "ourRhythm": "Our rhythm",
+    "allEvents": "All events",
+    "getDirections": "Get directions",
+    "addToCalendar": "Add to calendar",
+    "learnMore": "Learn more",
+    "contactUs": "Contact us",
+    "followInstagram": "Follow on Instagram",
+    "seeMinistries": "See our ministries",
+    "ourMeetings": "Our meetings"
+  },
+  "common": {
+    "welcome": "Welcome to Charis Haus",
+    "nextGathering": "Next gathering",
+    "openToAll": "Open to everyone",
+    "languages": "English & Deutsch",
+    "every": "Every",
+    "nth": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}}",
+    "weekdayPlural": "{day, select, 0 {Sundays} 6 {Saturdays} other {Days}}",
+    "weekday": "{day, select, 0 {Sunday} 1 {Monday} 2 {Tuesday} 3 {Wednesday} 4 {Thursday} 5 {Friday} 6 {Saturday} other {Day}}",
+    "at": "at",
+    "uhr": "",
+    "address": "Address",
+    "email": "Email",
+    "instagram": "Instagram",
+    "when": "When",
+    "where": "Where",
+    "anchor": "Anchor"
+  },
+  "home": {
+    "eyebrow": "Charis Haus · Berlin Mitte",
+    "beliefsEyebrow": "Our foundation",
+    "anchorsEyebrow": "What holds us together",
+    "audienceEyebrow": "Everyone is welcome",
+    "visionEyebrow": "One year with us",
+    "rhythmEyebrow": "Join us",
+    "rhythmTitle": "Our monthly rhythm",
+    "rhythmTitleAccent": "rhythm",
+    "faqEyebrow": "Questions",
+    "faqTitle": "FAQs",
+    "visitEyebrow": "Plan your visit",
+    "comeAsYouAre": "Come as you are"
+  },
+  "events": {
+    "title": "Events",
+    "eyebrow": "Gather with us",
+    "heading": "Gather with us",
+    "intro": "Every Sunday is the Charis Experience, and on Saturdays we pray, reach out and grow as leaders together. All meetings are open to everyone.",
+    "rhythm": "The monthly rhythm",
+    "upcoming": "Upcoming",
+    "featured": "Special events",
+    "none": "No upcoming events right now — check back soon.",
+    "main": "Main gathering",
+    "special": "Special event",
+    "back": "All events",
+    "notFound": "This event could not be found."
+  },
+  "ministries": {
+    "title": "Ministries",
+    "eyebrow": "Get involved",
+    "heading": "There's a place for you",
+    "intro": "Each part of our life together grows from our four anchors: raising disciples, faith and knowledge, the supernatural, and a community of love.",
+    "schedule": "Schedule",
+    "anchors": "Anchors"
+  },
+  "contact": {
+    "title": "Contact",
+    "eyebrow": "Say hello",
+    "heading": "We'd love to meet you",
+    "intro": "You are welcome to simply show up at any of our meetings — or send us a message, a question or a prayer request.",
+    "findUs": "Where to find us",
+    "formTitle": "Send us a message",
+    "name": "Name",
+    "email": "Email",
+    "topic": "Topic",
+    "topics": {
+      "general": "General question",
+      "visit": "Planning a visit",
+      "prayer": "Prayer request",
+      "serve": "I'd like to get involved"
+    },
+    "message": "Message",
+    "consent": "I agree that my details will be used to answer my message (see privacy policy).",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Thank you! Your message has been sent. We'll get back to you soon.",
+    "error": "Sorry, something went wrong. Please email us directly at {email}.",
+    "mapTitle": "Map showing Charis Haus at Ziegelstraße 30, Berlin"
+  },
+  "footer": {
+    "gatherings": "Gatherings",
+    "visit": "Visit",
+    "connect": "Connect",
+    "privacy": "Privacy",
+    "imprint": "Imprint",
+    "rights": "All rights reserved."
+  },
+  "legal": {
+    "privacyTitle": "Privacy policy",
+    "imprintTitle": "Imprint"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you're looking for doesn't exist.",
+    "home": "Back to home"
+  }
+}

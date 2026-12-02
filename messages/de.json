@@ -1,0 +1,119 @@
+{
+  "nav": {
+    "home": "Start",
+    "events": "Veranstaltungen",
+    "ministries": "Dienste",
+    "contact": "Kontakt",
+    "menu": "Menü",
+    "close": "Schließen",
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache"
+  },
+  "cta": {
+    "planVisit": "Besuch planen",
+    "ourRhythm": "Unsere Treffen",
+    "allEvents": "Alle Veranstaltungen",
+    "getDirections": "Route planen",
+    "addToCalendar": "Zum Kalender hinzufügen",
+    "learnMore": "Mehr erfahren",
+    "contactUs": "Kontakt aufnehmen",
+    "followInstagram": "Auf Instagram folgen",
+    "seeMinistries": "Unsere Dienste",
+    "ourMeetings": "Unsere Treffen"
+  },
+  "common": {
+    "welcome": "Willkommen im Charis Haus",
+    "nextGathering": "Nächstes Treffen",
+    "openToAll": "Offen für alle",
+    "languages": "Deutsch & English",
+    "every": "Jeden",
+    "nth": "{n}.",
+    "weekdayPlural": "{day, select, 0 {Sonntag} 6 {Samstag} other {Tag}}",
+    "weekday": "{day, select, 0 {Sonntag} 1 {Montag} 2 {Dienstag} 3 {Mittwoch} 4 {Donnerstag} 5 {Freitag} 6 {Samstag} other {Tag}}",
+    "at": "um",
+    "uhr": "Uhr",
+    "address": "Adresse",
+    "email": "E-Mail",
+    "instagram": "Instagram",
+    "when": "Wann",
+    "where": "Wo",
+    "anchor": "Anker"
+  },
+  "home": {
+    "eyebrow": "Charis Haus · Berlin-Mitte",
+    "beliefsEyebrow": "Unser Fundament",
+    "anchorsEyebrow": "Was uns zusammenhält",
+    "audienceEyebrow": "Alle sind willkommen",
+    "visionEyebrow": "Ein Jahr mit uns",
+    "rhythmEyebrow": "Sei dabei",
+    "rhythmTitle": "Unser Monats­rhythmus",
+    "rhythmTitleAccent": "rhythmus",
+    "faqEyebrow": "Fragen",
+    "faqTitle": "Häufige Fragen",
+    "visitEyebrow": "Besuch planen",
+    "comeAsYouAre": "Komm, wie du bist"
+  },
+  "events": {
+    "title": "Veranstaltungen",
+    "eyebrow": "Komm vorbei",
+    "heading": "Komm vorbei",
+    "intro": "Jeden Sonntag feiern wir die Charis Experience, und samstags beten wir, gehen auf die Straße und wachsen gemeinsam als Leiter. Alle Treffen sind offen für jeden.",
+    "rhythm": "Der Monatsrhythmus",
+    "upcoming": "Demnächst",
+    "featured": "Besondere Veranstaltungen",
+    "none": "Gerade sind keine Veranstaltungen geplant – schau bald wieder vorbei.",
+    "main": "Hauptgottesdienst",
+    "special": "Besondere Veranstaltung",
+    "back": "Alle Veranstaltungen",
+    "notFound": "Diese Veranstaltung wurde nicht gefunden."
+  },
+  "ministries": {
+    "title": "Dienste",
+    "eyebrow": "Mach mit",
+    "heading": "Hier ist Platz für dich",
+    "intro": "Jeder Bereich unseres gemeinsamen Lebens wächst aus unseren vier Ankern: Jünger fördern, Glaube und Erkenntnis, das Übernatürliche und eine Gemeinschaft der Liebe.",
+    "schedule": "Termine",
+    "anchors": "Anker"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "eyebrow": "Sag Hallo",
+    "heading": "Wir freuen uns auf dich",
+    "intro": "Komm einfach zu einem unserer Treffen – oder schreib uns eine Nachricht, eine Frage oder ein Gebetsanliegen.",
+    "findUs": "So findest du uns",
+    "formTitle": "Schreib uns",
+    "name": "Name",
+    "email": "E-Mail",
+    "topic": "Thema",
+    "topics": {
+      "general": "Allgemeine Frage",
+      "visit": "Besuch planen",
+      "prayer": "Gebetsanliegen",
+      "serve": "Ich möchte mitmachen"
+    },
+    "message": "Nachricht",
+    "consent": "Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Nachricht verwendet werden (siehe Datenschutz).",
+    "send": "Nachricht senden",
+    "sending": "Wird gesendet…",
+    "sent": "Danke! Deine Nachricht wurde gesendet. Wir melden uns bald bei dir.",
+    "error": "Leider ist etwas schiefgelaufen. Bitte schreib uns direkt an {email}.",
+    "mapTitle": "Karte: Charis Haus in der Ziegelstraße 30, Berlin"
+  },
+  "footer": {
+    "gatherings": "Treffen",
+    "visit": "Besuch",
+    "connect": "Kontakt",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "legal": {
+    "privacyTitle": "Datenschutzerklärung",
+    "imprintTitle": "Impressum"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Die gesuchte Seite existiert nicht.",
+    "home": "Zur Startseite"
+  }
+}

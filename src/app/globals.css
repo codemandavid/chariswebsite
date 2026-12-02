@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #12345c; /* logo */
+  --color-night: #0a1628;
+  --color-night-2: #101f38;
+  --color-flame: #e5391f;
+  --color-ember: #f26b1d;
+  --color-amber: #f59e1b;
+  --color-gold: #f3dfa8;
+  --color-cream: #fbf6ec;
+  --color-sand: #f2e9d8;
+  --color-ink: #141c2b;
+  --color-muted: #5a6478;
+
+  --font-sans: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-amber);
+    color: var(--color-night);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-amber);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@utility display {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  line-height: 0.95;
+  letter-spacing: 0.005em;
+}
+@utility eyebrow {
+  @apply inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-[11px] font-semibold tracking-[0.22em] uppercase;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-200;
+}
+@utility btn-fire {
+  @apply btn text-white shadow-lg shadow-flame/25 hover:-translate-y-0.5 hover:shadow-flame/40;
+  background-image: linear-gradient(110deg, var(--color-flame), var(--color-ember) 55%, var(--color-amber));
+}
+@utility btn-light {
+  @apply btn bg-white text-night hover:bg-gold;
+}
+@utility btn-outline-light {
+  @apply btn border border-white/40 text-white hover:border-white hover:bg-white/10;
+}
+@utility btn-outline-dark {
+  @apply btn border border-night/25 text-night hover:border-night hover:bg-night hover:text-white;
+}
+@utility container-x {
+  @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-10;
+}
+@utility accent {
+  background-image: linear-gradient(100deg, var(--color-flame), var(--color-ember) 45%, var(--color-amber));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  /* room for umlauts/accents above cap height, which background-clip would otherwise cut */
+  padding-top: 0.14em;
+  margin-top: -0.14em;
+}
+
+/* Fire glow used on dark heroes — echoes the "Der Charis Experience" artwork */
+.fire-bg {
+  background-color: var(--color-night);
+  background-image:
+    radial-gradient(60% 55% at 50% 118%, rgba(245, 158, 27, 0.55), transparent 70%),
+    radial-gradient(45% 60% at -6% 85%, rgba(229, 57, 31, 0.55), transparent 70%),
+    radial-gradient(45% 60% at 106% 80%, rgba(229, 57, 31, 0.5), transparent 70%),
+    radial-gradient(40% 40% at 100% -5%, rgba(242, 107, 29, 0.35), transparent 70%),
+    radial-gradient(70% 70% at 50% 40%, rgba(18, 52, 92, 0.9), transparent 75%);
+}
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.18;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.9'/></svg>");
+}
+
+/* Only hide when JS is running, so content is always visible to crawlers / no-JS */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }

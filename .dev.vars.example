@@ -1,0 +1,6 @@
+# Secrets for local `wrangler dev` / `next dev`. Copy to .dev.vars.
+# In production set them with: npx wrangler secret put <NAME>
+TURNSTILE_SECRET_KEY=
+ANALYTICS_SALT=change-me-to-a-long-random-string
+# Only for scripts/seed-sanity.ts (never deployed):
+SANITY_WRITE_TOKEN=

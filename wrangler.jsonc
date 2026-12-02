@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "charis-haus",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "observability": { "enabled": true },
+
+  // Cookieless visitor analytics + contact messages.
+  // Create with: npx wrangler d1 create charis-haus  → paste the id below.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "charis-haus",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // Contact form → your inbox (requires Email Routing enabled on the domain
+  // and the destination address verified there).
+  "send_email": [
+    { "name": "EMAIL", "destination_address": "thecharishaus@gmail.com" }
+  ],
+
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://REPLACE_WITH_YOUR_DOMAIN",
+    "CONTACT_FROM": "website@REPLACE_WITH_YOUR_DOMAIN",
+    "CONTACT_TO": "thecharishaus@gmail.com",
+    "STUDIO_ORIGIN": "https://charishaus.sanity.studio"
+  }
+  // Uncomment once the domain is ready:
+  // "routes": [{ "pattern": "REPLACE_WITH_YOUR_DOMAIN", "custom_domain": true }]
+}
